@@ -1,0 +1,26 @@
+# Apktool 解包 / 构建工作目录
+apk_nores/
+apk_src/
+
+# 安装包与签名中间文件（可用脚本重新生成）
+*.apk
+*.idsig
+
+# 本地签名密钥（脚本首次运行可 keytool 生成）
+tools/release.keystore
+
+# 第三方 jar 体积较大，不入库；首次克隆后执行：
+#   mkdir -p tools && cd tools
+#   wget -O apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.9.3/apktool_2.9.3.jar
+#   wget -O uber-apk-signer.jar https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
+tools/apktool.jar
+tools/uber-apk-signer.jar
+tools/apktool
+
+# 编辑器与系统杂项
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
